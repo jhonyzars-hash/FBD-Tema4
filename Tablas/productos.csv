@@ -1,0 +1,5 @@
+"id_producto","nombre_producto","categoria","precio"
+1,"Martillo","Herramientas",150.00
+2,"Taladro","Electricas",1200.00
+3,"Desarmador","Herramientas",80.00
+4,"Pintura Blanca","Pinturas",250.00

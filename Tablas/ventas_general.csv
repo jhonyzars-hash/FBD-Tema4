@@ -1,0 +1,6 @@
+"id_venta","nombre_cliente","telefono_cliente","producto","categoria","precio","cantidad"
+1,"Juan Perez","9671111111","Martillo","Herramientas",150.00,2
+2,"Maria Lopez","9672222222","Taladro","Electricas",1200.00,1
+3,"Juan Perez","9671111111","Desarmador","Herramientas",80.00,3
+4,"Carlos Gomez","9673333333","Pintura Blanca","Pinturas",250.00,2
+5,"Ana Ruiz","9674444444","Taladro","Electricas",1200.00,1
